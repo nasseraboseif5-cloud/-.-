@@ -1,0 +1,18 @@
+{
+  "name": "صدقة جارية",
+  "short_name": "صدقة جارية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8faf8",
+  "theme_color": "#078b91",
+  "icons": [
+    {
+      "src": "assets/ahmed-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

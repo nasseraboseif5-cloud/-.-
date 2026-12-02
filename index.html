@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#078b91">
+<meta name="description" content="صدقة جارية على روح المرحوم والمغفور له بإذن الله أحمد جمال">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/ahmed-icon.png">
+<title>صدقة جارية</title>
+<style>
+:root{--teal:#078b91;--teal2:#12aab0;--navy:#123b48;--cream:#fff8e9;--gold:#d99a35;--ink:#18323b;--muted:#71848a;--line:#e9e4d8;--white:#fff;--shadow:0 8px 25px #163b4812}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:var(--ink);font-family:Tahoma,"Noto Naskh Arabic",Arial,sans-serif}
+button{font:inherit;cursor:pointer;border:0}.app{max-width:520px;margin:auto;min-height:100dvh;background:#f8faf8;position:relative;padding-bottom:86px;box-shadow:0 0 35px #123b4810}
+.top{height:60px;background:var(--teal);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 18px;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #064d5025}
+.top strong{font-size:19px}.top button{background:transparent;color:white;font-size:23px;padding:5px}
+.page{display:none;padding:14px}.page.active{display:block}
+.memorial{background:linear-gradient(120deg,#087f86,#16aab0);color:white;border-radius:18px;padding:17px 16px;display:flex;align-items:center;gap:14px;box-shadow:var(--shadow);overflow:hidden}
+.memorial img{width:70px;height:70px;object-fit:cover;border-radius:50%;border:3px solid #ffffffa8}
+.memorial b{font-size:16px;line-height:1.8}.memorial small{display:block;color:#e0ffff;margin-top:4px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;padding:15px;margin-top:13px;box-shadow:var(--shadow)}
+.section-title{font-weight:800;margin:18px 2px 10px;font-size:17px;display:flex;align-items:center;justify-content:space-between}
+.section-title small{color:var(--muted);font-size:11px;font-weight:400}
+.prayers{background:var(--cream);border:1px solid #f0dfbd;border-radius:17px;padding:13px;margin-top:13px}
+.prayer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;text-align:center}.prayer{padding:8px 1px}.prayer span{display:block;font-size:12px;color:#51666c}.prayer b{display:block;margin-top:7px;font-size:14px;color:var(--navy)}.sun{font-size:19px;color:var(--gold)}
+.next{background:#d9f1f0;border-radius:15px;text-align:center;padding:13px;margin-top:10px;color:var(--navy)}.next small{display:block}.next strong{font-size:25px;letter-spacing:1px;display:block;margin-top:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.tile{background:white;border:1px solid var(--line);border-radius:15px;min-height:98px;padding:12px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;box-shadow:var(--shadow);color:var(--ink)}.tile .emoji{font-size:27px}.tile b{font-size:13px}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:76px;background:#078b91;display:flex;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom);z-index:8;box-shadow:0 -4px 18px #123b4818}
+.nav{background:transparent;color:#d9ffff;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;min-width:58px;padding:8px 3px}.nav span{font-size:20px}.nav.active{color:white;font-weight:bold;background:#ffffff20;border-radius:15px}
+.list{display:grid;gap:10px}.list-item{background:white;border:1px solid var(--line);border-radius:15px;padding:15px;text-align:right;display:flex;justify-content:space-between;align-items:center;color:var(--ink)}
+.back{color:var(--teal);background:#e6f5f4;padding:8px 13px;border-radius:12px}
+.dhikr-text{font-size:25px;line-height:2.1;text-align:center;color:#173a45;padding:20px 8px}
+.counter-row{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0}.counter{width:106px;height:106px;border-radius:50%;background:var(--teal);color:white;font-size:36px;display:grid;place-items:center;box-shadow:0 7px 18px #078b9140}.round{width:43px;height:43px;border-radius:50%;background:#d9f1f0;color:var(--teal);font-size:23px}
+.primary{background:var(--teal);color:white;padding:13px 18px;border-radius:14px;width:100%;font-weight:bold}.secondary{background:#e6f5f4;color:var(--teal);padding:11px 15px;border-radius:12px}
+.quran-paper{background:#fff7e7;border:8px double #c99b55;border-radius:8px;padding:20px 15px;min-height:400px;color:#382b1d;text-align:center;line-height:2.2;font-size:23px}
+.note{color:var(--muted);font-size:12px;line-height:1.8}.pill{display:inline-block;background:#e5f4f2;color:#087f86;border-radius:30px;padding:5px 10px;font-size:11px}
+.settings-row{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+@media(min-width:600px){body{padding:16px 0}.app{border-radius:24px;overflow:hidden;min-height:calc(100dvh - 32px)}.bottom{bottom:16px;border-radius:0 0 24px 24px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><button aria-label="القائمة" onclick="showPage('sections')">☰</button><strong id="topTitle">صدقة جارية</strong><button aria-label="الإعدادات" onclick="showPage('settings')">⚙</button></header>
+
+<main>
+<section class="page active" id="home">
+  <div class="memorial"><img src="assets/ahmed-icon.png" alt="صورة أحمد جمال"><div><b>صدقة جارية على روح المرحوم والمغفور له بإذن الله أحمد جمال</b><small>اللهم اغفر له وارحمه واجعل قبره روضة من رياض الجنة</small></div></div>
+  <div class="prayers"><div class="section-title" style="margin:0 0 8px">🕌 مواقيت الصلاة <small>تحتاج تحديد الموقع لحساب الأوقات</small></div>
+    <div class="prayer-grid">
+      <div class="prayer"><span class="sun">☾</span><span>الفجر</span><b>—:—</b></div><div class="prayer"><span class="sun">☀</span><span>الظهر</span><b>—:—</b></div><div class="prayer"><span class="sun">☀</span><span>العصر</span><b>—:—</b></div><div class="prayer"><span class="sun">☀</span><span>المغرب</span><b>—:—</b></div><div class="prayer"><span class="sun">☾</span><span>العشاء</span><b>—:—</b></div>
+    </div>
+  </div>
+  <div class="next"><small>مواقيت الصلاة ستظهر بعد تفعيل الموقع والاتصال بمصدر موثوق</small><strong>--:--:--</strong></div>
+  <div class="section-title">أقسام التطبيق <small>اختر القسم</small></div>
+  <div class="grid">
+    <button class="tile" onclick="showPage('quran')"><span class="emoji">📖</span><b>القرآن الكريم</b></button>
+    <button class="tile" onclick="showPage('tafsir')"><span class="emoji">📚</span><b>تفسير القرآن</b></button>
+    <button class="tile" onclick="showPage('adhkar')"><span class="emoji">📿</span><b>الأذكار</b></button>
+    <button class="tile" onclick="showPage('duas')"><span class="emoji">🤲</span><b>الأدعية</b></button>
+    <button class="tile" onclick="showPage('tasbeeh')"><span class="emoji">🔵</span><b>السبحة</b></button>
+    <button class="tile" onclick="showPage('prayer')"><span class="emoji">🕌</span><b>الصلاة ومواقيتها</b></button>
+    <button class="tile" onclick="showPage('qibla')"><span class="emoji">🧭</span><b>اتجاه القبلة</b></button>
+    <button class="tile" onclick="showPage('audio')"><span class="emoji">🎧</span><b>التلاوات</b></button>
+    <button class="tile" onclick="showPage('khatma')"><span class="emoji">📅</span><b>الختمة والورد</b></button>
+  </div>
+  <div class="section-title">ورد اليوم</div>
+  <div class="card"><b>ابدأ يومك بذكر الله</b><p class="note">تابع أذكارك وتسبيحك، وسيتم حفظ تقدمك على هذا الجهاز.</p><button class="secondary" onclick="showPage('adhkar')">ابدأ الأذكار</button></div>
+</section>
+
+<section class="page" id="sections"><div class="section-title">جميع الأقسام</div><div class="grid" id="allTiles"></div></section>
+
+<section class="page" id="adhkar">
+  <div class="section-title">الأذكار <span class="pill">يُحفظ التقدم على جهازك</span></div>
+  <div class="list">
+    <button class="list-item" onclick="openDhikr('morning')">🌅 أذكار الصباح <b>←</b></button>
+    <button class="list-item" onclick="openDhikr('evening')">🌇 أذكار المساء <b>←</b></button>
+    <button class="list-item" onclick="openDhikr('sleep')">🌙 أذكار النوم <b>←</b></button>
+    <button class="list-item" onclick="openDhikr('wake')">☀️ أذكار الاستيقاظ <b>←</b></button>
+    <button class="list-item" onclick="openDhikr('after')">🤲 أذكار بعد الصلاة <b>←</b></button>
+  </div>
+</section>
+<section class="page" id="dhikr"><button class="back" onclick="showPage('adhkar')">رجوع للأذكار</button><div class="card"><span class="pill" id="dhikrKind">أذكار الصباح</span><div class="dhikr-text" id="dhikrText">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div><p class="note" id="dhikrSource">ورد في السنة، ويُقال مائة مرة.</p><div class="counter-row"><button class="round" onclick="resetDhikr()">↻</button><button class="counter" id="dhikrCount" onclick="countDhikr()">0</button><button class="round" onclick="countDhikr()">＋</button></div><button class="primary" onclick="nextDhikr()">التالي</button></div></section>
+
+<section class="page" id="duas"><div class="section-title">الأدعية</div><div class="card"><b>أدعية من القرآن والسنة</b><p class="note">سيُضاف المحتوى الكامل بعد مراجعة النصوص ومصادرها قبل النشر، لتجنب أي خطأ في النصوص الدينية.</p></div></section>
+
+<section class="page" id="tasbeeh"><div class="section-title">السبحة الإلكترونية</div><div class="card" style="text-align:center"><span class="pill">الذكر الحالي</span><div class="dhikr-text" style="font-size:23px">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div><div class="counter-row"><button class="round" onclick="resetTasbeeh()">↻</button><button class="counter" id="tasbeehCount" onclick="addTasbeeh()">0</button><button class="round" onclick="addTasbeeh()">＋</button></div><p class="note">اضغط على الدائرة لزيادة العدد. يتم حفظ العدد تلقائيًا.</p><button class="secondary" onclick="resetTasbeeh()">إعادة العداد</button></div></section>
+
+<section class="page" id="quran"><div class="section-title">القرآن الكريم <span class="pill">نموذج واجهة</span></div><div class="card"><div class="settings-row"><b>السورة</b><span>الفاتحة ▾</span></div><div class="settings-row"><b>الجزء</b><span>الأول</span></div><div class="quran-paper">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br><br>الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>الرَّحْمَٰنِ الرَّحِيمِ<br>مَالِكِ يَوْمِ الدِّينِ<br>إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ</div><p class="note">هذه معاينة تصميمية لسورة الفاتحة فقط. يلزم إدراج مصحف كامل موثّق ومرخّص قبل اعتبار قسم القرآن مكتملًا.</p><div style="display:flex;gap:10px"><button class="secondary" style="flex:1">السابق</button><button class="primary" style="flex:1">التالي</button></div></div></section>
+
+<section class="page" id="tafsir"><div class="section-title">تفسير القرآن</div><div class="card"><b>تفسير الآيات</b><p class="note">سيتم ربط هذا القسم بمصدر تفسير موثوق، مع عرض اسم الكتاب والمفسر وتوثيق المصدر.</p></div></section>
+<section class="page" id="prayer"><div class="section-title">الصلاة ومواقيتها</div><div class="card"><b>تفعيل مواقيت الصلاة</b><p class="note">يتطلب هذا القسم تحديد المدينة أو السماح باستخدام الموقع، ثم اعتماد طريقة حساب مناسبة. لم نضع أوقاتًا تخمينية.</p><button class="primary" onclick="alert('سيتم تفعيل تحديد الموقع وربط مصدر المواقيت في مرحلة التكامل.')">إعداد الموقع</button></div></section>
+<section class="page" id="qibla"><div class="section-title">اتجاه القبلة</div><div class="card" style="text-align:center"><div style="font-size:90px;padding:20px">🧭</div><b>بوصلة القبلة</b><p class="note">تحتاج صلاحية المستشعرات والموقع على الهاتف. ستتم إضافة البوصلة الفعلية في مرحلة التكامل.</p></div></section>
+<section class="page" id="audio"><div class="section-title">التلاوات الصوتية</div><div class="card"><b>القراء</b><p class="note">مشاري راشد العفاسي · البهتيمي · سعد الغامدي</p><p class="note">لم نضع روابط صوتية غير متحققة. ستُضاف مصادر تشغيل وتحميل موثوقة مع دعم التشغيل في الخلفية.</p></div></section>
+<section class="page" id="khatma"><div class="section-title">الختمة والورد</div><div class="card"><b>متابعة ختمة القرآن</b><p class="note">يمكن حفظ تقدمك محليًا في هذا الإصدار الأولي. ستضاف خطط الختمة والتذكيرات في مرحلة التكامل.</p><div class="settings-row"><span>الصفحة الحالية</span><b id="savedPage">1</b></div><button class="primary" onclick="let n=+(localStorage.getItem('savedPage')||1)+1;localStorage.setItem('savedPage',n);document.getElementById('savedPage').textContent=n">تسجيل تقدم القراءة</button></div></section>
+<section class="page" id="settings"><div class="section-title">الإعدادات</div><div class="card"><div class="settings-row"><span>اسم التطبيق</span><b>صدقة جارية</b></div><div class="settings-row"><span>العمل دون إنترنت</span><b>للمحتوى المحمّل والمحلي</b></div><div class="settings-row"><span>الإعلانات</span><b>بدون إعلانات</b></div><div class="settings-row"><span>لوحة تحكم المالك</span><b>مرحلة لاحقة</b></div><p class="note">الإصدار الحالي نموذج أولي قابل للتجربة، وليس النسخة النهائية المكتملة.</p></div></section>
+</main>
+
+<nav class="bottom">
+<button class="nav active" data-page="home" onclick="showPage('home')"><span>⌂</span>الرئيسية</button>
+<button class="nav" data-page="tasbeeh" onclick="showPage('tasbeeh')"><span>◉</span>العبادات</button>
+<button class="nav" data-page="quran" onclick="showPage('quran')"><span>▤</span>المحتوى</button>
+<button class="nav" data-page="adhkar" onclick="showPage('adhkar')"><span>✿</span>الأذكار</button>
+<button class="nav" data-page="sections" onclick="showPage('sections')"><span>•••</span>المزيد</button>
+</nav>
+</div>
+<script>
+const pages=['home','sections','adhkar','dhikr','duas','tasbeeh','quran','tafsir','prayer','qibla','audio','khatma','settings'];
+const titles={home:'صدقة جارية',sections:'جميع الأقسام',adhkar:'الأذكار',dhikr:'الأذكار',duas:'الأدعية',tasbeeh:'السبحة الإلكترونية',quran:'القرآن الكريم',tafsir:'تفسير القرآن',prayer:'الصلاة ومواقيتها',qibla:'اتجاه القبلة',audio:'التلاوات',khatma:'الختمة والورد',settings:'الإعدادات'};
+function showPage(id){pages.forEach(p=>document.getElementById(p)?.classList.toggle('active',p===id));document.getElementById('topTitle').textContent=titles[id]||'صدقة جارية';document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('active',n.dataset.page===id || (id==='dhikr'&&n.dataset.page==='adhkar')));window.scrollTo(0,0)}
+const tiles=[['📖','القرآن الكريم','quran'],['📚','تفسير القرآن','tafsir'],['📿','الأذكار المتنوعة','adhkar'],['🤲','الأدعية','duas'],['🕌','الصلاة ومواقيتها','prayer'],['🧭','اتجاه القبلة','qibla'],['🔵','المسبحة والورد','tasbeeh'],['🎧','التلاوات','audio'],['📅','الختمة','khatma']];
+document.getElementById('allTiles').innerHTML=tiles.map(t=>`<button class="tile" onclick="showPage('${t[2]}')"><span class="emoji">${t[0]}</span><b>${t[1]}</b></button>`).join('');
+let tas=+(localStorage.getItem('tasbeeh')||0);document.getElementById('tasbeehCount').textContent=tas;
+function addTasbeeh(){tas++;localStorage.setItem('tasbeeh',tas);document.getElementById('tasbeehCount').textContent=tas}
+function resetTasbeeh(){tas=0;localStorage.setItem('tasbeeh',tas);document.getElementById('tasbeehCount').textContent=tas}
+const dhikrs={morning:[['سُبْحَانَ اللَّهِ وَبِحَمْدِهِ','مائة مرة'],['أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ','ورد استغفار']],evening:[['سُبْحَانَ اللَّهِ وَبِحَمْدِهِ','مائة مرة'],['أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ','ورد استغفار']],sleep:[['بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا','ذكر النوم']],wake:[['الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ','ذكر الاستيقاظ']],after:[['أَسْتَغْفِرُ اللَّهَ','ثلاث مرات']]};
+let kind='morning',idx=0,dc=0;
+function openDhikr(k){kind=k;idx=0;dc=0;renderDhikr();showPage('dhikr')}
+function renderDhikr(){let d=dhikrs[kind][idx];document.getElementById('dhikrKind').textContent={morning:'أذكار الصباح',evening:'أذكار المساء',sleep:'أذكار النوم',wake:'أذكار الاستيقاظ',after:'أذكار بعد الصلاة'}[kind];document.getElementById('dhikrText').textContent=d[0];document.getElementById('dhikrSource').textContent=d[1]+' — يُستكمل توثيق جميع الأذكار ومصادرها قبل النشر النهائي.';document.getElementById('dhikrCount').textContent=dc}
+function countDhikr(){dc++;document.getElementById('dhikrCount').textContent=dc}
+function resetDhikr(){dc=0;renderDhikr()}
+function nextDhikr(){idx=(idx+1)%dhikrs[kind].length;dc=0;renderDhikr()}
+document.getElementById('savedPage').textContent=localStorage.getItem('savedPage')||1;
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>

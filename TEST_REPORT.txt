@@ -1,0 +1,9 @@
+تقرير فحص صدقة جارية
+====================
+[نجاح] JavaScript syntax: node --check
+[نجاح] HTML parsing: Python HTMLParser
+[تعذر] اختبار واجهة آلي عبر Chromium: ERR_BLOCKED_BY_ADMINISTRATOR عند فتح ملف/عنوان الاختبار المحلي.
+[غير منفذ] اختبار على جهاز Android حقيقي.
+[غير منفذ] بناء APK: أدوات Flutter/Dart/Gradle/Android SDK غير متاحة في بيئة البناء.
+
+الحالة: نسخة PWA أولية قابلة للتجربة بعد رفعها على HTTPS، وليست نسخة APK نهائية مكتملة الوظائف.
